@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - LUXE Fashion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">LUXE<span>Fashion</span></a>
+            <button class="nav-toggle" id="navToggle">&#9776;</button>
+            <ul class="nav-menu" id="navMenu">
+                <button class="nav-close" id="navClose">&times;</button>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Produk</a></li>
+                <li>
+                    <a href="cart.html" class="cart-link">
+                        Keranjang
+                        <span class="cart-count" id="cartCount">0</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Product Detail -->
+    <section class="product-detail-section">
+        <div class="container" id="productDetail" data-aos="fade-up">
+            <!-- Diisi oleh JavaScript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h3>LUXE<span>Fashion</span></h3>
+                    <p>Toko fashion online terpercaya dengan koleksi terlengkap dan harga terbaik.</p>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Produk</a></li>
+                        <li><a href="cart.html">Keranjang</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="300">
+                    <h4>Kategori</h4>
+                    <ul>
+                        <li><a href="products.html?kategori=baju">Baju</a></li>
+                        <li><a href="products.html?kategori=celana">Celana</a></li>
+                        <li><a href="products.html?kategori=jaket">Jaket</a></li>
+                        <li><a href="products.html?kategori=aksesoris">Aksesoris</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="400">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li>Email: info@luxefashion.com</li>
+                        <li>WhatsApp: 0812-3456-7890</li>
+                        <li>Instagram: @luxefashion</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE Fashion. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-widget">
+        <button class="chatbot-toggle" id="chatbotToggle">
+            <span class="chat-icon">&#128172;</span>
+            <span class="close-icon">&#10005;</span>
+        </button>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">&#129302;</div>
+                    <div>
+                        <h4>LUXE Assistant</h4>
+                        <span class="chatbot-status">Online</span>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">&#10005;</button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages"></div>
+            <div class="chatbot-input-area">
+                <input type="text" id="chatbotInput" placeholder="Ketik pertanyaan..." autocomplete="off">
+                <button id="chatbotSend">&#10148;</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/chatbot.js"></script>
+    <script>AOS.init({ duration: 800, easing: 'ease-out', once: true, offset: 80 });</script>
+</body>
+</html>
